@@ -1,0 +1,23 @@
+{
+  "validUser": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "lockedUser": {
+    "username": "locked_out_user",
+    "password": "secret_sauce"
+  },
+  "invalidUser": {
+    "username": "standard_user",
+    "password": "wrong_password"
+  },
+  "checkout": {
+    "firstName": "Keith",
+    "lastName": "Lamond",
+    "zipCode": "97201"
+  },
+  "products": {
+    "backpack": "Sauce Labs Backpack",
+    "bikeLight": "Sauce Labs Bike Light"
+  }
+}

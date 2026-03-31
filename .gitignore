@@ -1,0 +1,28 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Allure binary installation
+.allure/
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Allure results (generated at runtime)
+allure-results/
+allure-report/
+
+# Log files
+*.log
+
+# Environment/secrets
+.env
